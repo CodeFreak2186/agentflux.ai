@@ -1,36 +1,107 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AgentFlux.ai - Portfolio Website
 
-## Getting Started
+A modern, interactive portfolio website built with Next.js 15, React 19, TypeScript, and Tailwind CSS. Features smooth animations, 3D elements, and a responsive design.
 
-First, run the development server:
+## ✨ Features
 
+- **Modern Tech Stack**: Built with Next.js 15 (App Router), React 19, and TypeScript
+- **Stunning Animations**: Smooth GSAP animations and transitions
+- **3D Elements**: Interactive 3D models using Three.js and React Three Fiber
+- **Responsive Design**: Fully responsive across all devices
+- **Dark Theme**: Beautiful dark-themed UI with gradient accents
+- **Animated Testimonials**: Infinite scrolling testimonial cards
+- **Interactive Components**: Spotlight effects, animated counters, and more
+- **Email Integration**: Quick copy-to-clipboard email functionality
+
+## 🚀 Tech Stack
+
+- **Framework**: [Next.js 15](https://nextjs.org/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Animations**: [GSAP](https://greensock.com/gsap/)
+- **3D Graphics**: [Three.js](https://threejs.org/) & [React Three Fiber](https://docs.pmnd.rs/react-three-fiber)
+- **Font**: Poppins (Google Fonts)
+
+## 📦 Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/CodeFreak2186/agentflux.ai.git
+cd agentflux.ai
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Run the development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-## Learn More
+## 🏗️ Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+agentfluxai/
+├── app/                    # Next.js app directory
+│   ├── globals.css        # Global styles and animations
+│   ├── layout.tsx         # Root layout
+│   └── page.tsx           # Home page
+├── components/            # React components
+│   ├── canvas/           # 3D canvas components
+│   ├── hero/             # Hero section components
+│   ├── ui/               # Reusable UI components
+│   ├── Clients.tsx       # Testimonials section
+│   └── Navbar.tsx        # Navigation bar
+├── constant/             # Constants and data
+│   └── index.ts          # App constants
+├── lib/                  # Utility functions
+│   └── utils.ts
+└── public/               # Static assets
+    ├── images/          # Image files
+    └── models/          # 3D model files
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎨 Key Components
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Hero Section**: Animated text with 3D model integration
+- **Animated Counter**: Displays statistics with smooth counting animation
+- **Testimonials**: Infinite scrolling client reviews with images
+- **Navbar**: Responsive navigation with smooth scroll
+- **Magic Button**: Interactive button with email copy functionality
+- **Spotlight Effects**: Dynamic lighting effects
 
-## Deploy on Vercel
+## 🛠️ Build & Deploy
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Build for production:
+```bash
+npm run build
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Start production server:
+```bash
+npm start
+```
+
+## 📧 Contact
+
+**Sanskaar Undale**
+- Email: sanskaarundale@gmail.com
+- GitHub: [@CodeFreak2186](https://github.com/CodeFreak2186)
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 🙏 Acknowledgments
+
+- Design inspiration from various modern portfolio websites
+- UI components inspired by [Aceternity UI](https://ui.aceternity.com/)
+- 3D models and animations using React Three Fiber ecosystem
+
+---
+
+Made with ❤️ by Sanskaar Undale
